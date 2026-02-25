@@ -1,0 +1,33 @@
+doctor_name,department,experience_years,rating,availability,distance_km
+Dr. Eme_1,Emergency,20,4.6,1,15
+Dr. Eme_2,Emergency,25,4.2,1,8
+Dr. Eme_3,Emergency,9,3.8,1,11
+Dr. Eme_4,Emergency,25,3.6,0,6
+Dr. Car_1,Cardiology,7,4.5,1,9
+Dr. Car_2,Cardiology,4,3.6,1,1
+Dr. Car_3,Cardiology,7,3.5,1,3
+Dr. Car_4,Cardiology,21,4.8,0,5
+Dr. Neu_1,Neurology,21,3.5,0,15
+Dr. Neu_2,Neurology,21,4.1,1,5
+Dr. Neu_3,Neurology,13,5.0,0,7
+Dr. Neu_4,Neurology,15,4.9,1,3
+Dr. Ort_1,Orthopedics,20,4.8,0,8
+Dr. Ort_2,Orthopedics,20,3.7,1,8
+Dr. Ort_3,Orthopedics,23,4.1,0,5
+Dr. Ort_4,Orthopedics,7,4.4,1,12
+Dr. Pul_1,Pulmonology,23,3.7,0,10
+Dr. Pul_2,Pulmonology,24,3.5,0,10
+Dr. Pul_3,Pulmonology,16,3.6,0,10
+Dr. Pul_4,Pulmonology,4,4.2,1,13
+Dr. Gas_1,Gastroenterology,10,3.6,0,1
+Dr. Gas_2,Gastroenterology,18,4.8,0,14
+Dr. Gas_3,Gastroenterology,18,3.8,1,8
+Dr. Gas_4,Gastroenterology,16,4.5,1,2
+Dr. Der_1,Dermatology,11,4.5,0,13
+Dr. Der_2,Dermatology,19,4.2,1,6
+Dr. Der_3,Dermatology,20,4.5,0,10
+Dr. Der_4,Dermatology,14,4.0,0,4
+Dr. Gen_1,General Medicine,13,4.8,1,2
+Dr. Gen_2,General Medicine,20,4.3,1,12
+Dr. Gen_3,General Medicine,20,5.0,0,5
+Dr. Gen_4,General Medicine,9,3.5,0,15

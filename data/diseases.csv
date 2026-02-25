@@ -1,0 +1,97 @@
+disease_name,symptoms,description,department
+Heart Attack,"chest pain, sweating, shortness of breath",Heart Attack is a condition related to Cardiology. It requires medical attention.,Cardiology
+Heart Attack,"chest pain, sweating, shortness of breath",Heart Attack is a condition related to Cardiology. It requires medical attention.,Cardiology
+Heart Attack,"chest pain, sweating, shortness of breath",Heart Attack is a condition related to Cardiology. It requires medical attention.,Cardiology
+Heart Attack,"chest pain, sweating, shortness of breath",Heart Attack is a condition related to Cardiology. It requires medical attention.,Cardiology
+Angina,"chest discomfort, fatigue, dizziness",Angina is a condition related to Cardiology. It requires medical attention.,Cardiology
+Angina,"chest discomfort, fatigue, dizziness",Angina is a condition related to Cardiology. It requires medical attention.,Cardiology
+Angina,"chest discomfort, fatigue, dizziness",Angina is a condition related to Cardiology. It requires medical attention.,Cardiology
+Angina,"chest discomfort, fatigue, dizziness",Angina is a condition related to Cardiology. It requires medical attention.,Cardiology
+Arrhythmia,"irregular heartbeat, palpitations, fainting",Arrhythmia is a condition related to Cardiology. It requires medical attention.,Cardiology
+Arrhythmia,"irregular heartbeat, palpitations, fainting",Arrhythmia is a condition related to Cardiology. It requires medical attention.,Cardiology
+Arrhythmia,"irregular heartbeat, palpitations, fainting",Arrhythmia is a condition related to Cardiology. It requires medical attention.,Cardiology
+Arrhythmia,"irregular heartbeat, palpitations, fainting",Arrhythmia is a condition related to Cardiology. It requires medical attention.,Cardiology
+Stroke,"sudden weakness, slurred speech, confusion",Stroke is a condition related to Neurology. It requires medical attention.,Neurology
+Stroke,"sudden weakness, slurred speech, confusion",Stroke is a condition related to Neurology. It requires medical attention.,Neurology
+Stroke,"sudden weakness, slurred speech, confusion",Stroke is a condition related to Neurology. It requires medical attention.,Neurology
+Stroke,"sudden weakness, slurred speech, confusion",Stroke is a condition related to Neurology. It requires medical attention.,Neurology
+Migraine,"headache, nausea, sensitivity to light",Migraine is a condition related to Neurology. It requires medical attention.,Neurology
+Migraine,"headache, nausea, sensitivity to light",Migraine is a condition related to Neurology. It requires medical attention.,Neurology
+Migraine,"headache, nausea, sensitivity to light",Migraine is a condition related to Neurology. It requires medical attention.,Neurology
+Migraine,"headache, nausea, sensitivity to light",Migraine is a condition related to Neurology. It requires medical attention.,Neurology
+Epilepsy,"seizures, loss of awareness",Epilepsy is a condition related to Neurology. It requires medical attention.,Neurology
+Epilepsy,"seizures, loss of awareness",Epilepsy is a condition related to Neurology. It requires medical attention.,Neurology
+Epilepsy,"seizures, loss of awareness",Epilepsy is a condition related to Neurology. It requires medical attention.,Neurology
+Epilepsy,"seizures, loss of awareness",Epilepsy is a condition related to Neurology. It requires medical attention.,Neurology
+Fracture,"bone pain, swelling, deformity",Fracture is a condition related to Orthopedics. It requires medical attention.,Orthopedics
+Fracture,"bone pain, swelling, deformity",Fracture is a condition related to Orthopedics. It requires medical attention.,Orthopedics
+Fracture,"bone pain, swelling, deformity",Fracture is a condition related to Orthopedics. It requires medical attention.,Orthopedics
+Fracture,"bone pain, swelling, deformity",Fracture is a condition related to Orthopedics. It requires medical attention.,Orthopedics
+Arthritis,"joint pain, stiffness, swelling",Arthritis is a condition related to Orthopedics. It requires medical attention.,Orthopedics
+Arthritis,"joint pain, stiffness, swelling",Arthritis is a condition related to Orthopedics. It requires medical attention.,Orthopedics
+Arthritis,"joint pain, stiffness, swelling",Arthritis is a condition related to Orthopedics. It requires medical attention.,Orthopedics
+Arthritis,"joint pain, stiffness, swelling",Arthritis is a condition related to Orthopedics. It requires medical attention.,Orthopedics
+Sprain,"joint pain, bruising, limited movement",Sprain is a condition related to Orthopedics. It requires medical attention.,Orthopedics
+Sprain,"joint pain, bruising, limited movement",Sprain is a condition related to Orthopedics. It requires medical attention.,Orthopedics
+Sprain,"joint pain, bruising, limited movement",Sprain is a condition related to Orthopedics. It requires medical attention.,Orthopedics
+Sprain,"joint pain, bruising, limited movement",Sprain is a condition related to Orthopedics. It requires medical attention.,Orthopedics
+Asthma,"shortness of breath, wheezing, cough",Asthma is a condition related to Pulmonology. It requires medical attention.,Pulmonology
+Asthma,"shortness of breath, wheezing, cough",Asthma is a condition related to Pulmonology. It requires medical attention.,Pulmonology
+Asthma,"shortness of breath, wheezing, cough",Asthma is a condition related to Pulmonology. It requires medical attention.,Pulmonology
+Asthma,"shortness of breath, wheezing, cough",Asthma is a condition related to Pulmonology. It requires medical attention.,Pulmonology
+Pneumonia,"fever, cough, chest pain",Pneumonia is a condition related to Pulmonology. It requires medical attention.,Pulmonology
+Pneumonia,"fever, cough, chest pain",Pneumonia is a condition related to Pulmonology. It requires medical attention.,Pulmonology
+Pneumonia,"fever, cough, chest pain",Pneumonia is a condition related to Pulmonology. It requires medical attention.,Pulmonology
+Pneumonia,"fever, cough, chest pain",Pneumonia is a condition related to Pulmonology. It requires medical attention.,Pulmonology
+COPD,"chronic cough, breathlessness",COPD is a condition related to Pulmonology. It requires medical attention.,Pulmonology
+COPD,"chronic cough, breathlessness",COPD is a condition related to Pulmonology. It requires medical attention.,Pulmonology
+COPD,"chronic cough, breathlessness",COPD is a condition related to Pulmonology. It requires medical attention.,Pulmonology
+COPD,"chronic cough, breathlessness",COPD is a condition related to Pulmonology. It requires medical attention.,Pulmonology
+Gastritis,"stomach pain, nausea, bloating",Gastritis is a condition related to Gastroenterology. It requires medical attention.,Gastroenterology
+Gastritis,"stomach pain, nausea, bloating",Gastritis is a condition related to Gastroenterology. It requires medical attention.,Gastroenterology
+Gastritis,"stomach pain, nausea, bloating",Gastritis is a condition related to Gastroenterology. It requires medical attention.,Gastroenterology
+Gastritis,"stomach pain, nausea, bloating",Gastritis is a condition related to Gastroenterology. It requires medical attention.,Gastroenterology
+Appendicitis,"lower abdominal pain, fever",Appendicitis is a condition related to Gastroenterology. It requires medical attention.,Gastroenterology
+Appendicitis,"lower abdominal pain, fever",Appendicitis is a condition related to Gastroenterology. It requires medical attention.,Gastroenterology
+Appendicitis,"lower abdominal pain, fever",Appendicitis is a condition related to Gastroenterology. It requires medical attention.,Gastroenterology
+Appendicitis,"lower abdominal pain, fever",Appendicitis is a condition related to Gastroenterology. It requires medical attention.,Gastroenterology
+Ulcer,"burning stomach pain, vomiting",Ulcer is a condition related to Gastroenterology. It requires medical attention.,Gastroenterology
+Ulcer,"burning stomach pain, vomiting",Ulcer is a condition related to Gastroenterology. It requires medical attention.,Gastroenterology
+Ulcer,"burning stomach pain, vomiting",Ulcer is a condition related to Gastroenterology. It requires medical attention.,Gastroenterology
+Ulcer,"burning stomach pain, vomiting",Ulcer is a condition related to Gastroenterology. It requires medical attention.,Gastroenterology
+Eczema,"itchy rash, dry skin",Eczema is a condition related to Dermatology. It requires medical attention.,Dermatology
+Eczema,"itchy rash, dry skin",Eczema is a condition related to Dermatology. It requires medical attention.,Dermatology
+Eczema,"itchy rash, dry skin",Eczema is a condition related to Dermatology. It requires medical attention.,Dermatology
+Eczema,"itchy rash, dry skin",Eczema is a condition related to Dermatology. It requires medical attention.,Dermatology
+Psoriasis,"red patches, flaky skin",Psoriasis is a condition related to Dermatology. It requires medical attention.,Dermatology
+Psoriasis,"red patches, flaky skin",Psoriasis is a condition related to Dermatology. It requires medical attention.,Dermatology
+Psoriasis,"red patches, flaky skin",Psoriasis is a condition related to Dermatology. It requires medical attention.,Dermatology
+Psoriasis,"red patches, flaky skin",Psoriasis is a condition related to Dermatology. It requires medical attention.,Dermatology
+Fungal Infection,"skin redness, itching",Fungal Infection is a condition related to Dermatology. It requires medical attention.,Dermatology
+Fungal Infection,"skin redness, itching",Fungal Infection is a condition related to Dermatology. It requires medical attention.,Dermatology
+Fungal Infection,"skin redness, itching",Fungal Infection is a condition related to Dermatology. It requires medical attention.,Dermatology
+Fungal Infection,"skin redness, itching",Fungal Infection is a condition related to Dermatology. It requires medical attention.,Dermatology
+Viral Fever,"fever, fatigue, body ache",Viral Fever is a condition related to General Medicine. It requires medical attention.,General Medicine
+Viral Fever,"fever, fatigue, body ache",Viral Fever is a condition related to General Medicine. It requires medical attention.,General Medicine
+Viral Fever,"fever, fatigue, body ache",Viral Fever is a condition related to General Medicine. It requires medical attention.,General Medicine
+Viral Fever,"fever, fatigue, body ache",Viral Fever is a condition related to General Medicine. It requires medical attention.,General Medicine
+Flu,"fever, cough, sore throat",Flu is a condition related to General Medicine. It requires medical attention.,General Medicine
+Flu,"fever, cough, sore throat",Flu is a condition related to General Medicine. It requires medical attention.,General Medicine
+Flu,"fever, cough, sore throat",Flu is a condition related to General Medicine. It requires medical attention.,General Medicine
+Flu,"fever, cough, sore throat",Flu is a condition related to General Medicine. It requires medical attention.,General Medicine
+Anemia,"fatigue, pale skin, weakness",Anemia is a condition related to General Medicine. It requires medical attention.,General Medicine
+Anemia,"fatigue, pale skin, weakness",Anemia is a condition related to General Medicine. It requires medical attention.,General Medicine
+Anemia,"fatigue, pale skin, weakness",Anemia is a condition related to General Medicine. It requires medical attention.,General Medicine
+Anemia,"fatigue, pale skin, weakness",Anemia is a condition related to General Medicine. It requires medical attention.,General Medicine
+Severe Trauma,"heavy bleeding, unconsciousness",Severe Trauma is a condition related to Emergency. It requires medical attention.,Emergency
+Severe Trauma,"heavy bleeding, unconsciousness",Severe Trauma is a condition related to Emergency. It requires medical attention.,Emergency
+Severe Trauma,"heavy bleeding, unconsciousness",Severe Trauma is a condition related to Emergency. It requires medical attention.,Emergency
+Severe Trauma,"heavy bleeding, unconsciousness",Severe Trauma is a condition related to Emergency. It requires medical attention.,Emergency
+Cardiac Arrest,"no pulse, unconscious",Cardiac Arrest is a condition related to Emergency. It requires medical attention.,Emergency
+Cardiac Arrest,"no pulse, unconscious",Cardiac Arrest is a condition related to Emergency. It requires medical attention.,Emergency
+Cardiac Arrest,"no pulse, unconscious",Cardiac Arrest is a condition related to Emergency. It requires medical attention.,Emergency
+Cardiac Arrest,"no pulse, unconscious",Cardiac Arrest is a condition related to Emergency. It requires medical attention.,Emergency
+Severe Allergic Reaction,"swelling, breathing difficulty",Severe Allergic Reaction is a condition related to Emergency. It requires medical attention.,Emergency
+Severe Allergic Reaction,"swelling, breathing difficulty",Severe Allergic Reaction is a condition related to Emergency. It requires medical attention.,Emergency
+Severe Allergic Reaction,"swelling, breathing difficulty",Severe Allergic Reaction is a condition related to Emergency. It requires medical attention.,Emergency
+Severe Allergic Reaction,"swelling, breathing difficulty",Severe Allergic Reaction is a condition related to Emergency. It requires medical attention.,Emergency
